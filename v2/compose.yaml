@@ -33,7 +33,7 @@ services:
 
   # OGP/画像プロキシ。既定で有効です。
   hyperproxy:
-    image: ghcr.io/concrnt/hyperproxy:v0.5.1
+    image: ghcr.io/concrnt/hyperproxy:v1.0.2
     restart: always
     environment:
       - "PORT=8000"
